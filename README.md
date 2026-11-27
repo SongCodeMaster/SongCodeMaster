@@ -51,8 +51,6 @@
 
 <div align="center">
 
-프로젝트별 문제 정의와 해결 과정은 **[포트폴리오](PORTFOLIO_URL)** 에 정리했습니다.
-
 </div>
 
 <br/>
