@@ -73,7 +73,5 @@
 
 <div align="center">
 
-한성대학교 컴퓨터공학과 (2027.02 졸업 예정) · KB IT's Your Life 7기 수료 · SQLD
-
 
 </div>
